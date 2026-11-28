@@ -1,3 +1,22 @@
+# Carson's Desk: the page
+
+This file holds the web page behind Carson's Desk. The desk skill publishes it as a private page in the user's own Claude account. The page shows the user's todos, dates, and goals; it reads Todoist and the calendar only if the user allows it, and it sends nothing anywhere else.
+
+It is kept here as text, inside the one code block below, because Carson ships as plain text files only.
+
+## Writing it out
+
+Copy everything inside the code block to a file named `index.html`, exactly as it is. Use a command, never retyping:
+
+    awk '/^```html$/{f=1;next} /^```$/{f=0} f' "<this file>" > index.html
+
+Then check the copy: it must have exactly 949 lines, its first line must be `<!DOCTYPE html>`, and its last line must be `</html>`. If it does not match, do not use it; say what happened.
+
+If no command can be run in this session, read this file and write the block to `index.html` with the file-writing tool, changing nothing, then make the same check.
+
+## The page
+
+```html
 <!DOCTYPE html>
 <html lang="en" data-palette="navy">
 <head>
@@ -947,3 +966,4 @@ el("today").textContent = new Date().toLocaleDateString(undefined, { weekday: "l
 </script>
 </body>
 </html>
+```

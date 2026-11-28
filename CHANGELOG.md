@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.16.0 — 2026-11-28
+
+- The two page templates and the budget program are now carried as text inside Markdown reference files, and the skills write them out when needed. The pages and the program themselves are unchanged. The Anthropic directory accepts only Markdown, text, JSON, YAML, and images from Community plugins.
+- A plugin icon.
+
 ## 0.15.3 — 2026-11-28
 
 - Sample papers for an invented household, at bartlebot.com/carson/samples/, with three things to try. The README links them.
