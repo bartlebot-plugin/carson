@@ -8,7 +8,7 @@ You hand Carson a document: a bill, a letter, an insurance policy, a photo of so
 
 Carson is built for people who are comfortable with email and a web browser and not much else. It asks one question at a time, in plain words.
 
-**Status (version 0.15.2).** Carson covers setup, filing, the daily and weekly routines, Carson's Desk, a household budget, papers kept either in Google Drive or in a folder on a computer, papers you already had, shared households, and house procedures. Its author uses it every day. The newest parts (shared households, bringing in old papers, and live Outlook calendar reading) have not yet been tried by other people.
+**Status (version 0.15.3).** Carson covers setup, filing, the daily and weekly routines, Carson's Desk, a household budget, papers kept either in Google Drive or in a folder on a computer, papers you already had, shared households, and house procedures. Its author uses it every day. The newest parts (shared households, bringing in old papers, and live Outlook calendar reading) have not yet been tried by other people.
 
 ## What Carson does
 
@@ -45,6 +45,14 @@ Carson is built for people who are comfortable with email and a web browser and 
 3. Type: `set up Carson`
 
 After setup, the things you will say most are "file this," "check my inbox," and "where is my…?" Setup leaves a one-page guide called "How to use Carson" in your folder.
+
+## Try it with sample papers
+
+Ten invented papers for an invented household are at https://bartlebot.com/carson/samples/. Set Carson up on a new, empty practice folder, then try:
+
+1. Attach the sample electric bill and type `file this`. Carson files a clearly named copy, writes a short note, and suggests a todo to pay it by the due date.
+2. Attach the rest, type `file these`, then ask `when does my car insurance renew?` Carson answers from its notes.
+3. Type `what's due?` or `brief me`. Carson lists what the papers call for.
 
 To take a break or stop, say "pause Carson" or "stop Carson." Carson turns off its routines and tells you what is left. Your documents and notes stay where they are.
 

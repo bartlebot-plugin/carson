@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.3 — 2026-11-28
+
+- Sample papers for an invented household, at bartlebot.com/carson/samples/, with three things to try. The README links them.
+
 ## 0.15.2 — 2026-11-28
 
 - No longer described as an early test build.
