@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.1 — 2026-12-05
+
+- The banner image is no longer in the plugin, and the icon was saved again without embedded metadata. The directory could not check the images as they were.
+
 ## 0.16.0 — 2026-11-28
 
 - The two page templates and the budget program are now carried as text inside Markdown reference files, and the skills write them out when needed. The pages and the program themselves are unchanged. The Anthropic directory accepts only Markdown, text, JSON, YAML, and images from Community plugins.

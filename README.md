@@ -1,5 +1,3 @@
-![Carson: keep your household files, calendars, and todos in proper order.](Carson-banner.png)
-
 # Carson
 
 A household filing and admin assistant for Claude, for people who would rather not think about paperwork.
@@ -8,7 +6,7 @@ You hand Carson a document: a bill, a letter, an insurance policy, a photo of so
 
 Carson is built for people who are comfortable with email and a web browser and not much else. It asks one question at a time, in plain words.
 
-**Status (version 0.16.0).** Carson covers setup, filing, the daily and weekly routines, Carson's Desk, a household budget, papers kept either in Google Drive or in a folder on a computer, papers you already had, shared households, and house procedures. Its author uses it every day. The newest parts (shared households, bringing in old papers, and live Outlook calendar reading) have not yet been tried by other people.
+**Status (version 0.16.1).** Carson covers setup, filing, the daily and weekly routines, Carson's Desk, a household budget, papers kept either in Google Drive or in a folder on a computer, papers you already had, shared households, and house procedures. Its author uses it every day. The newest parts (shared households, bringing in old papers, and live Outlook calendar reading) have not yet been tried by other people.
 
 ## What Carson does
 
