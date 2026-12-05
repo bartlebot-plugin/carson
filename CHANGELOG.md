@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.2 — 2026-12-05
+
+- The icon is removed from the plugin. The directory refused it as an image it could not check. The plugin now contains no images.
+
 ## 0.16.1 — 2026-12-05
 
 - The banner image is no longer in the plugin, and the icon was saved again without embedded metadata. The directory could not check the images as they were.
